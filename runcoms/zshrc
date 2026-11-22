@@ -18,7 +18,7 @@ fi
 # for tmux: export 256color
 export TERM=xterm-256color
 export PKG_CONFIG_PATH="/usr/local/lib/pkgconfig"
-export PATH=/opt/homebrew/bin:$PATH
+# export PATH=/opt/homebrew/bin:$PATH
 
 # Make ls directory names readable on black background
 export LSCOLORS=ExfxcxdxbxEgEdabagacad
@@ -66,7 +66,7 @@ eval "$(rbenv init -)"
 
 export EDITOR='nvim'
 export BUNDLER_EDITOR='nvim'
-export MANPAGER='/opt/homebrew/bin/nvim +Man!'
+# export MANPAGER='/opt/homebrew/bin/nvim +Man!'
 
 source ~/.tmuxinator.zsh
 eval "$(direnv hook zsh)"
@@ -74,10 +74,10 @@ eval "$(direnv hook zsh)"
 # Add fzf to your ctrl + r terminal reverse search
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
-export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+# export NVM_DIR="$HOME/.nvm"
+# [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
+# [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
+# export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
 
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
